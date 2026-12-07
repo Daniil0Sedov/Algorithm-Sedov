@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif;">
+<text x="400.0" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Зависимость среднего числа проб от load_factor (capacity = 97)</text>
+<line x1="70.0" y1="50" x2="70.0" y2="420" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70.0" y="440" text-anchor="middle" font-size="12" fill="#555">0.00</text>
+<line x1="70" y1="420.0" x2="770" y2="420.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="424.0" text-anchor="end" font-size="12" fill="#555">0.80</text>
+<line x1="210.0" y1="50" x2="210.0" y2="420" stroke="#e5e7eb" stroke-width="1"/>
+<text x="210.0" y="440" text-anchor="middle" font-size="12" fill="#555">0.20</text>
+<line x1="70" y1="346.0" x2="770" y2="346.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="350.0" text-anchor="end" font-size="12" fill="#555">1.16</text>
+<line x1="350.0" y1="50" x2="350.0" y2="420" stroke="#e5e7eb" stroke-width="1"/>
+<text x="350.0" y="440" text-anchor="middle" font-size="12" fill="#555">0.40</text>
+<line x1="70" y1="272.0" x2="770" y2="272.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="276.0" text-anchor="end" font-size="12" fill="#555">1.51</text>
+<line x1="490.0" y1="50" x2="490.0" y2="420" stroke="#e5e7eb" stroke-width="1"/>
+<text x="490.0" y="440" text-anchor="middle" font-size="12" fill="#555">0.60</text>
+<line x1="70" y1="198.0" x2="770" y2="198.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="202.0" text-anchor="end" font-size="12" fill="#555">1.87</text>
+<line x1="630.0" y1="50" x2="630.0" y2="420" stroke="#e5e7eb" stroke-width="1"/>
+<text x="630.0" y="440" text-anchor="middle" font-size="12" fill="#555">0.80</text>
+<line x1="70" y1="124.0" x2="770" y2="124.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="128.0" text-anchor="end" font-size="12" fill="#555">2.23</text>
+<line x1="770.0" y1="50" x2="770.0" y2="420" stroke="#e5e7eb" stroke-width="1"/>
+<text x="770.0" y="440" text-anchor="middle" font-size="12" fill="#555">1.00</text>
+<line x1="70" y1="50.0" x2="770" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="54.0" text-anchor="end" font-size="12" fill="#555">2.58</text>
+<line x1="70" y1="50" x2="70" y2="420" stroke="#333" stroke-width="1.5"/>
+<line x1="70" y1="420" x2="770" y2="420" stroke="#333" stroke-width="1.5"/>
+<text x="420.0" y="465" text-anchor="middle" font-size="13" fill="#222">load_factor</text>
+<text x="20" y="235.0" text-anchor="middle" font-size="13" fill="#222" transform="rotate(-90 20 235.0)">Среднее число проб (avg_probes)</text>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2.5" points="106.1,378.5 142.2,378.5 178.2,364.6 214.3,357.7 250.4,361.9 286.5,364.6 322.6,337.0 358.7,331.8 394.7,327.7 430.8,312.1 466.9,291.7 503.0,250.5 539.1,238.0 575.2,194.6 611.2,173.7 647.3,124.2 683.4,107.4"/>
+<circle cx="106.1" cy="378.5" r="4" fill="#1f77b4"/>
+<circle cx="142.2" cy="378.5" r="4" fill="#1f77b4"/>
+<circle cx="178.2" cy="364.6" r="4" fill="#1f77b4"/>
+<circle cx="214.3" cy="357.7" r="4" fill="#1f77b4"/>
+<circle cx="250.4" cy="361.9" r="4" fill="#1f77b4"/>
+<circle cx="286.5" cy="364.6" r="4" fill="#1f77b4"/>
+<circle cx="322.6" cy="337.0" r="4" fill="#1f77b4"/>
+<circle cx="358.7" cy="331.8" r="4" fill="#1f77b4"/>
+<circle cx="394.7" cy="327.7" r="4" fill="#1f77b4"/>
+<circle cx="430.8" cy="312.1" r="4" fill="#1f77b4"/>
+<circle cx="466.9" cy="291.7" r="4" fill="#1f77b4"/>
+<circle cx="503.0" cy="250.5" r="4" fill="#1f77b4"/>
+<circle cx="539.1" cy="238.0" r="4" fill="#1f77b4"/>
+<circle cx="575.2" cy="194.6" r="4" fill="#1f77b4"/>
+<circle cx="611.2" cy="173.7" r="4" fill="#1f77b4"/>
+<circle cx="647.3" cy="124.2" r="4" fill="#1f77b4"/>
+<circle cx="683.4" cy="107.4" r="4" fill="#1f77b4"/>
+<line x1="90" y1="66" x2="112" y2="66" stroke="#1f77b4" stroke-width="2.5"/>
+<text x="118" y="70" font-size="12" fill="#222">capacity = 97</text>
+</svg>
